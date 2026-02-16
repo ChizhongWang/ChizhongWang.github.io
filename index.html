@@ -131,6 +131,18 @@
 
         footer a:hover { text-decoration: underline; }
 
+        .back-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            font-size: 0.9rem;
+            color: var(--primary-blue);
+            text-decoration: none;
+            margin-bottom: 1.5rem;
+        }
+
+        .back-link:hover { text-decoration: underline; }
+
         @media (max-width: 640px) {
             .container { padding: 48px 1.25rem 80px; }
             .site-header h1 { font-size: 1.35rem; }
@@ -140,6 +152,7 @@
 </head>
 <body>
     <div class="container">
+        <a class="back-link" href="https://ai.verifaible.space">&larr; ai.verifaible.space</a>
         <header class="site-header">
             <h1><a href="https://ai.verifaible.space">VerifAIble</a> Research</h1>
             <p>Papers and benchmark reports on verifiable AI evidence collection.</p>
@@ -154,7 +167,7 @@
                     <span class="badge">Benchmark</span> February 2026
                 </div>
                 <p class="paper-desc">
-                    First end-to-end benchmark for LLM Agent verifiable evidence collection. 4 models &times; 21 cases covering text, tables, dynamic pages, PDFs, and video. Includes API cost analysis with OpenRouter pricing.
+                    First end-to-end benchmark for LLM Agent verifiable evidence collection. 5 models &times; 21 cases covering text, tables, dynamic pages, PDFs, and video. Includes API cost analysis with OpenRouter pricing.
                 </p>
             </li>
         </ul>
