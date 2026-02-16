@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Research | VerifAIble</title>
+    <meta name="description" content="VerifAIble Research — papers and benchmark reports on verifiable AI evidence collection.">
+    <link rel="canonical" href="https://research.verifaible.space/">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%2310a37f'/><path d='M10 10L16 23L22 10' fill='none' stroke='white' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/></svg>">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://research.verifaible.space/">
+    <meta property="og:title" content="Research | VerifAIble">
+    <meta property="og:description" content="Papers and benchmark reports on verifiable AI evidence collection.">
+    <meta property="og:site_name" content="VerifAIble">
+
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        :root {
+            --primary-blue: #4A90E2;
+            --light-blue: #E8F4FD;
+            --text-dark: #1A1A1A;
+            --text-gray: #666666;
+            --white: #FFFFFF;
+            --border: #e5e7eb;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+            color: var(--text-dark);
+            line-height: 1.6;
+            background: var(--white);
+        }
+
+        .container {
+            max-width: 720px;
+            margin: 0 auto;
+            padding: 80px 2rem 120px;
+        }
+
+        .site-header {
+            margin-bottom: 3rem;
+        }
+
+        .site-header h1 {
+            font-size: 1.6rem;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+        }
+
+        .site-header h1 a {
+            text-decoration: none;
+            color: var(--text-dark);
+        }
+
+        .site-header p {
+            color: var(--text-gray);
+            font-size: 0.95rem;
+        }
+
+        .paper-list {
+            list-style: none;
+        }
+
+        .paper-item {
+            padding: 1.5rem 0;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .paper-item:first-child {
+            border-top: 1px solid var(--border);
+        }
+
+        .paper-title {
+            font-size: 1.1rem;
+            font-weight: 600;
+            line-height: 1.4;
+            margin-bottom: 0.4rem;
+        }
+
+        .paper-title a {
+            text-decoration: none;
+            color: var(--primary-blue);
+        }
+
+        .paper-title a:hover {
+            text-decoration: underline;
+        }
+
+        .paper-meta {
+            font-size: 0.85rem;
+            color: var(--text-gray);
+            margin-bottom: 0.5rem;
+        }
+
+        .paper-desc {
+            font-size: 0.92rem;
+            color: #444;
+            line-height: 1.6;
+        }
+
+        .badge {
+            display: inline-block;
+            background: var(--light-blue);
+            color: var(--primary-blue);
+            padding: 0.15rem 0.5rem;
+            border-radius: 4px;
+            font-size: 0.75rem;
+            font-weight: 600;
+            margin-right: 0.4rem;
+            vertical-align: middle;
+        }
+
+        footer {
+            margin-top: 4rem;
+            padding-top: 1.5rem;
+            border-top: 1px solid var(--border);
+            font-size: 0.85rem;
+            color: var(--text-gray);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        footer a {
+            color: var(--primary-blue);
+            text-decoration: none;
+        }
+
+        footer a:hover { text-decoration: underline; }
+
+        @media (max-width: 640px) {
+            .container { padding: 48px 1.25rem 80px; }
+            .site-header h1 { font-size: 1.35rem; }
+            footer { flex-direction: column; gap: 0.5rem; text-align: center; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header class="site-header">
+            <h1><a href="https://ai.verifaible.space">VerifAIble</a> Research</h1>
+            <p>Papers and benchmark reports on verifiable AI evidence collection.</p>
+        </header>
+
+        <ul class="paper-list">
+            <li class="paper-item">
+                <div class="paper-title">
+                    <a href="/verifaible-bench/">VerifAIble Bench: Evaluating LLM Agents on Verifiable Evidence Collection from Real-World Web Sources</a>
+                </div>
+                <div class="paper-meta">
+                    <span class="badge">Benchmark</span> February 2026
+                </div>
+                <p class="paper-desc">
+                    First end-to-end benchmark for LLM Agent verifiable evidence collection. 4 models &times; 21 cases covering text, tables, dynamic pages, PDFs, and video. Includes API cost analysis with OpenRouter pricing.
+                </p>
+            </li>
+        </ul>
+
+        <footer>
+            <span>&copy; 2026 VerifAIble</span>
+            <a href="https://github.com/ChizhongWang/OpenVerifAIble" target="_blank">GitHub</a>
+        </footer>
+    </div>
+</body>
+</html>
